@@ -55,7 +55,7 @@
     "ethers": "^5.1.0",
     "fastify": "5.12.8",
     "file-exists": "^5.0.1",
-    "mongodb": "^4.17.2",
+    "mongodb": "^7.9.0",
     "newrelic": "^13.20.0",
     "node-fetch": "^2.6.1"
   },
